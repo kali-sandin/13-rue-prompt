@@ -1,0 +1,26 @@
+[
+  {
+    "file": "right-cover-template-OK.png",
+    "width": 1060,
+    "height": 1484,
+    "sha256": "7e4f46bb7fa54551e1109c173df606298cffbdb599518cecbc5e5282e6c3c6aa"
+  },
+  {
+    "file": "right-cover-template-fachada.png",
+    "width": 1060,
+    "height": 1484,
+    "sha256": "c06866dce06a2eacd7b5e6a16d20767ebbf9df3643108a6f4bea295ead62af4b"
+  },
+  {
+    "file": "right-cover-template-walls-OK.png",
+    "width": 1060,
+    "height": 1484,
+    "sha256": "c73db247218a38e78a622cb8f26bd5357e32c89db6c49ff4523c24cb53220e2a"
+  },
+  {
+    "file": "right-cover-test1.png",
+    "width": 1060,
+    "height": 1484,
+    "sha256": "4b106ee7c83c43dca64f7f358fd47ffb4f9482f0554c066f43fd0713e3db69cb"
+  }
+]

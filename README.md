@@ -84,3 +84,7 @@ La composición parte de un fondo de `1672x941 px` y escala todo proporcionalmen
 ```
 
 En CSS está expresado como porcentajes calculados contra `1672x941` para que mantenga posición al escalar.
+
+## Templates de autoría
+
+Los templates finales de la página derecha se conservan en [`assets/templates/`](assets/templates/README.md), con dimensiones y hashes de los originales. Las páginas actuales permanecen intactas.
